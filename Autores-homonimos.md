@@ -2,7 +2,7 @@ A seguir 106 casos de grafia distinta de supostamente o mesmo nome. As diferenç
 * Parte igual: EM MAIÚSCULAS;
 * Parte diferente: **a mais** ou <del>a menos</del>.
 
-perc_semelhantes |    dif_12      |   nome1    |  nome2                       
+% de semelhaça |    dif_12      |   nome1    |  nome2                       
 -----------------|----------------------------------------------------|---------------------------------------------------|---------------------------
 098              | PAULA FRASSINE<del>t</del>TI CASTELO BRANCO CAMURCA FERNANDES                                                                                         | paula frassinetti castelo branco camurca fernandes | paula frassineti castelo branco camurca fernandes
  097              | MARCOS ROB<b>e</b>RTO COLOMBO BARNESE                                                                                                                 | marcos robrto colombo barnese                      | marcos roberto colombo barnese
